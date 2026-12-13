@@ -1,13 +1,11 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:C2410C,100:F97316&height=210&section=header&text=CocoWorld%20Vid%C3%A9o&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=S%C3%A9rie%20New%20World%20%E2%80%A2%20par%20Lye%20%26%20Tsumun&descAlignY=58&descSize=19" width="100%" alt="CocoWorld Vidéo Banner"/>
+  <img src="https://avatars.githubusercontent.com/u/368385776?v=4" alt="CocoWorld Vidéo Logo" width="160"/>
 
-  <img src="https://avatars.githubusercontent.com/u/368385776?v=4" alt="CocoWorld Vidéo Logo" width="130"/>
-
-  <br/>
+  # 🎬 CocoWorld Vidéo 🌴
 
   <a href="https://github.com/CocoWorld-Video">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=620&lines=%F0%9F%8C%8D+New+World+%E2%80%94+Saison+1;%F0%9F%8E%AC+Une+s%C3%A9rie+Minecraft+par+Lye+%26+Tsumun;%F0%9F%8C%B4+Dans+l'univers+de+CocoWorld" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=680&lines=%F0%9F%8C%8D+New+World+%E2%80%94+Saison+1+%F0%9F%8C%8D;%F0%9F%8E%AC+Une+s%C3%A9rie+Minecraft+par+Lye+%26+Tsumun+%F0%9F%8E%AC;%F0%9F%8C%B4+Dans+l'univers+de+CocoWorld+%F0%9F%8C%B4" alt="Typing SVG"/>
   </a>
 
   <br/>
@@ -81,6 +79,8 @@ Cette organisation GitHub centralise l'ensemble des projets, plugins sur mesure 
 > [!NOTE]
 > Les dépôts de **CocoWorld Vidéo** sont réservés à l'équipe de production. Pour découvrir le développement du serveur Minecraft, rendez-vous sur [**CocoWorld Dev**](https://github.com/cocoworld-mc) ou rejoignez la communauté sur [**Discord**](https://discord.com/invite/coco-club).
 
+---
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:C2410C,100:F97316&height=110&section=footer&text=%C2%A9%202026%20CocoWorld%20Vid%C3%A9o%20%E2%80%94%20Tous%20droits%20r%C3%A9serv%C3%A9s&fontSize=14&fontColor=ffffff&fontAlignY=68" width="100%" alt="CocoWorld Vidéo Footer"/>
+  <p><sub>© 2026 CocoWorld Vidéo — Tous droits réservés</sub></p>
 </div>
