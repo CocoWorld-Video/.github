@@ -2,7 +2,7 @@
 
   <img src="https://avatars.githubusercontent.com/u/368385776?v=4" alt="CocoWorld Vidéo Logo" width="160"/>
 
-  # 🎬 CocoWorld Vidéo 🌴
+  # 🌴 CocoWorld Vidéo 🌴
 
   <a href="https://github.com/CocoWorld-Video">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=680&lines=%F0%9F%8C%8D+New+World+%E2%80%94+Saison+1+%F0%9F%8C%8D;%F0%9F%8E%AC+Une+s%C3%A9rie+Minecraft+par+Lye+%26+Tsumun+%F0%9F%8E%AC;%F0%9F%8C%B4+Dans+l'univers+de+CocoWorld+%F0%9F%8C%B4" alt="Typing SVG"/>
